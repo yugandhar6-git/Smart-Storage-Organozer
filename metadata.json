@@ -1,0 +1,5 @@
+{
+  "name": "Smart Storage Organizer",
+  "description": "An intelligent, OS-inspired file system manager that provides advanced file classification, hash-based duplicate detection, and storage analytics.",
+  "requestFramePermissions": []
+}
